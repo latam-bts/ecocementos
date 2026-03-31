@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promoción Alión</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #0099BB; /* Color turquesa del fondo */
+            font-family: 'Montserrat', Arial, sans-serif; /* Aquí cambiamos la fuente */            color: white;
+            display: flex;
+            justify-content: center;
+        }
+
+        .contenedor-principal {
+            width: 100%;
+            max-width: 600px; /* Ancho típico de un flyer/email */
+            background-color: #0099BB;
+            position: relative;
+            padding-bottom: 40px;
+        }
+
+        /* Sección superior */
+        .seccion-superior {
+            /* Aquí iría la imagen de los sacos si la tuvieras */
+            /* background-image: url('fondo_de_sacos.jpg'); */ 
+            background-color: #0099BB;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            padding: 40px 20px 20px 20px;
+            text-align: center;
+        }
+
+        .contenido-superior {
+            position: relative;
+            z-index: 2;
+        }
+
+        h1 {
+            font-size: 36px;
+            margin: 0;
+            font-weight: normal;
+        }
+
+        .resaltado {
+            background-color: white;
+            color: #0099BB;
+            display: inline-block;
+            padding: 5px 15px;
+            font-weight: bold;
+            margin-top: 5px;
+        }
+
+        .subtitulo {
+            font-size: 16px;
+            margin: 25px 0 0 0;
+            line-height: 1.4;
+        }
+
+        /* ESPACIO PARA LA IMAGEN DEL SEÑOR CORREGIDO */
+        .contenedor-imagen-senor {
+            width: 100%;
+            text-align: center;
+            margin: 10px 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        .contenedor-imagen-senor img {
+            max-width: 85%; /* Ajusta este valor si quieres al señor más grande o pequeño */
+            height: auto;
+            display: block;
+        }
+
+        /* Sección de texto inferior */
+        .seccion-inferior {
+            padding: 20px 30px 0 30px;
+            text-align: center;
+            font-size: 16px;
+            line-height: 1.5;
+        }
+
+        .parrafo-destacado {
+            margin-bottom: 25px;
+        }
+
+        strong {
+            font-weight: bold;
+        }
+
+        /* Logo al final */
+        .footer-logo {
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .logo-alion {
+            font-size: 32px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .sub-logo {
+            font-size: 12px;
+            margin-top: -5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="contenedor-principal">
+        
+        <div class="seccion-superior">
+            <div class="contenido-superior">
+                <h1>Juégatela</h1>
+                <div class="resaltado">por tus clientes.</div>
+                
+                <p class="subtitulo">
+                    Por eso te invitamos a distribuir entre tus ferreteros, el<br>
+                    material promocional que próximamente te estará llegando.
+                </p>
+            </div>
+        </div>
+
+        <div class="contenedor-imagen-senor">
+            <img src="https://github.com/user-attachments/assets/55a99036-17d8-44f1-9e8d-78598bbe445c" alt="Distribuidor Alión">
+        </div>
+        <div class="seccion-inferior">
+            <p class="parrafo-destacado">
+                En los siguientes días estarás recibiendo el <strong>Baúl ALIÓN</strong> con<br>
+                nuevo material promocional para que entregues a tus clientes<br>
+                codificados que venden <strong>Cemento ALIÓN</strong>.
+            </p>
+
+            <p>
+                Te sugerimos entregar a cada cliente un artículo promocional<br>
+                por cada 20 sacos vendidos; sin embargo, puedes utilizarlo<br>
+                según tu estrategia comercial para rotar el cemento.
+            </p>
+
+            <div class="footer-logo">
+                <div class="logo-alion">ALION</div>
+                <div class="sub-logo">Molins° corona</div>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
